@@ -1,158 +1,142 @@
-<!-- ═══════════════════ HEADER ═══════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,50:00c2ff,100:7b2ff7&height=230&section=header&text=Samuel.exe&fontSize=70&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Welcome%20to%20my%20little%20corner%20of%20the%20internet!&descSize=18&descAlignY=60" alt="Header" />
-</p>
+<!-- ====================================================================== --> <!-- SLEEPY DEV.exe — GitHub Profile (English) --> <!-- ====================================================================== --> <div align="center"> <p> <strong>🇺🇸 English</strong> &nbsp;|&nbsp; <a href="README.pt-BR.md">🇧🇷 Português (BR)</a> </p> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:22d3ee,100:f472b6&height=230&section=header&text=SLEEPY%20DEV.exe&fontSize=62&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Currently%20awake.%20Unfortunately.&descSize=19&descAlignY=62" alt="SLEEPY DEV.exe Header" width="100%" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=800&lines=Building+curious+systems+at+2+AM+%E2%80%94+where+creativity+outruns+sleep.;Samuel+%7C+Polaar+%E2%80%94+Computer+Science+Enthusiast;Technical+High+School+%2B+Canada+Exchange+2026+%28ILSC+Vancouver%29;Open+to+projects%2C+collaborations+%26+international+opportunities" alt="Typing animation" /> <p> <img src="https://komarev.com/ghpvc/?username=Polaar027&label=PROFILE+VIEWS&color=a855f7&style=for-the-badge" alt="Profile views" /> <img src="https://img.shields.io/badge/ENGLISH-B2-22d3ee?style=for-the-badge&labelColor=0d0f1a" alt="English B2" /> <img src="https://img.shields.io/badge/CANADA_EXCHANGE-2026-f472b6?style=for-the-badge&labelColor=0d0f1a" alt="Canada Exchange 2026" /> <img src="https://img.shields.io/badge/COLLABORATION-OPEN-a855f7?style=for-the-badge&labelColor=0d0f1a" alt="Open to collaborations" /> </p> <p> <a href="#about"><img src="https://img.shields.io/badge/ABOUT-1e1b4b?style=for-the-badge" alt="About" /></a> <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-581c87?style=for-the-badge" alt="Projects" /></a> <a href="#tech-stack"><img src="https://img.shields.io/badge/TECH_STACK-1e1b4b?style=for-the-badge" alt="Tech Stack" /></a> <a href="#currently"><img src="https://img.shields.io/badge/CURRENTLY-581c87?style=for-the-badge" alt="Currently" /></a> <a href="#stats"><img src="https://img.shields.io/badge/STATS-1e1b4b?style=for-the-badge" alt="Stats" /></a> <a href="#contact"><img src="https://img.shields.io/badge/CONTACT-831843?style=for-the-badge" alt="Contact" /></a> </p> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:22d3ee,100:f472b6&height=3" alt="" width="100%" /> </div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%BE;Loading+developer.exe...;Turning+coffee+into+questionable+code;Works+on+my+machine.+Probably." alt="Typing SVG" />
-</p>
+<a id="about"></a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-Compiling...-00ff99?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/LOCATION-Brazil%20🇧🇷-00c2ff?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/COFFEE-Required%20☕-7b2ff7?style=for-the-badge&labelColor=0d1117" />
-</p>
+🕹️ ABOUT.sys — Player Profile
 
-<p align="center">
-  <b>👨‍💻 Software Developer in Progress | Desenvolvedor em construção</b>
-  <br>
-  <i>Somewhere between a brilliant idea and a missing semicolon.</i>
-  <br>
-  <i>Em algum lugar entre uma ideia genial e um ponto e vírgula desaparecido.</i>
-</p>
+Hi, I'm Samuel | Polaar — a Brazilian technical high school student studying Informatics for Internet and an intermediate developer driven by curiosity, documentation, and real-world problem solving.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+In 2026, I took part in a three-month educational exchange in Canada (SEDU Canada / ILSC Vancouver), which strengthened my B2 English and my goal of building an international career in Computer Science and Software Engineering.
 
-## 🖥️ ABOUT_ME.exe
+text
+╔═══════════════════════════════════════════════════════════════════╗
+║ SLEEPY DEV.exe // SYSTEM DASHBOARD                                ║
+╠═══════════════════════════════════════════════════════════════════╣
+║ PLAYER      : Samuel | Polaar (@Polaar027)                        ║
+║ CLASS       : Computer Science Enthusiast                         ║
+║ EDUCATION   : Technical High School - Informatics for Internet    ║
+║ INTL. XP    : Canada Exchange 2026 - SEDU / ILSC Vancouver        ║
+║ LANGUAGES   : Portuguese (native) | English (B2)                  ║
+║ DEV LEVEL   : Intermediate - docs, research and AI-assisted dev   ║
+║ SLEEP BAR   : [##........] 22%  (codes late, fueled by curiosity) ║
+║ CO-OP MODE  : Open to projects, hackathons and collaborations     ║
+╚═══════════════════════════════════════════════════════════════════╝
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:22d3ee,100:f472b6&height=3" alt="" width="100%" /> </div>
 
-```text
-╔══════════════════════════════════════════════╗
-║              SYSTEM INFORMATION              ║
-╠══════════════════════════════════════════════╣
-║ USER       : Samuel Silva                    ║
-║ LOCATION   : Brazil 🇧🇷                       ║
-║ OCCUPATION : Developer in progress           ║
-║ STATUS     : Compiling... ▓▓▓▓▓▓▓▓░░ 80%     ║
-║ COFFEE     : Required ☕                      ║
-║ BUGS       : It's a feature.                 ║
-║ DREAM      : Building something extraordinary║
-╚══════════════════════════════════════════════╝
-```
+<a id="projects"></a>
 
-> 🇺🇸 **EN:** I'm a technology enthusiast interested in **software development**, **artificial intelligence**, and **building digital solutions**. I enjoy experimenting with ideas, learning new technologies, and turning concepts into real projects.
->
-> 🇧🇷 **PT:** Sou entusiasta de tecnologia, interessado em **desenvolvimento de software**, **inteligência artificial** e **criação de soluções digitais**. Gosto de experimentar ideias, aprender novas tecnologias e transformar conceitos em projetos reais.
+🎮 PROJECTS.rom — Arcade Quest Log
+⭐ LEVEL 01 — MAIN QUEST · Escola Presença & Lanche PWA
+<div align="center"> <a href="https://github.com/Polaar027/escola-presenca-lanche-pwa"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Polaar027&repo=escola-presenca-lanche-pwa&theme=radical&bg_color=0d0f1a&title_color=c084fc&text_color=e2e8f0&icon_color=22d3ee&border_color=a855f7&border_radius=12" alt="Escola Presença & Lanche PWA" /> </a> </div>
 
-### 🧠 Developer philosophy.exe
+Mostrar imagem
 
-```diff
-+ If it works, don't touch it.
-! (Actually, refactor it.)
-+ Google is my senior developer.
-+ Every bug is an unexpected learning opportunity.
-+ Documentation is my best friend. Stack Overflow is my emergency contact.
-- console.log() is a debugging strategy. Don't judge.
-```
+Problem solved: built for daily school operations to cut food waste with better meal-demand forecasting, speed up gate and cafeteria queues, block duplicate snack pickups, give real-time class/canteen visibility, and respect LGPD privacy by keeping facial biometrics strictly local.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+🧩 Feature	⚙️ How it works
+100% client-side face recognition	128-D Euclidean matching in the browser (@vladmandic/face-api, local models, zero external CDNs) with manual search fallback by name or enrollment ID
+Role-isolated views	Gate & Cafeteria (/portaria, /refeitorio), Canteen dashboard (/cantina), Coordination panel (/dashboard)
+Offline-first, privacy-first sync	Workbox PWA + IndexedDB + BroadcastChannel, QR / 6-digit pairing, zero-knowledge E2E-encrypted sync (AES-256-GCM, Web Crypto API, Netlify Functions & Blobs)
+Automated verification	Vitest, fake-indexeddb, Testing Library and Playwright E2E
+<p> <img src="https://img.shields.io/badge/React_19-0d0f1a?style=flat-square&logo=react&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/TypeScript-0d0f1a?style=flat-square&logo=typescript&logoColor=3178c6" /> <img src="https://img.shields.io/badge/Vite_7-0d0f1a?style=flat-square&logo=vite&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Tailwind_v4-0d0f1a?style=flat-square&logo=tailwindcss&logoColor=38bdf8" /> <img src="https://img.shields.io/badge/PWA-0d0f1a?style=flat-square&logo=pwa&logoColor=f472b6" /> <img src="https://img.shields.io/badge/Netlify-0d0f1a?style=flat-square&logo=netlify&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/Vitest-0d0f1a?style=flat-square&logo=vitest&logoColor=fcc72b" /> <img src="https://img.shields.io/badge/Playwright-0d0f1a?style=flat-square&logo=playwright&logoColor=2ead33" /> </p>
+🚍 LEVEL 02 — SECONDARY QUEST · CorporateTransport
 
-## ⚙️ TECH_STACK.exe
+Mostrar imagem Mostrar imagem
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,kotlin,react,nodejs,flask,git,github,vscode,androidstudio&perline=6" />
-</p>
+Corporate transportation management system: employee shuttle routes and schedules, fleet/vehicle/driver control, and boarding attendance tracking. The verified stack will be published once the repository is public.
 
-### 📡 Currently learning / Atualmente aprendendo
+🧩 LEVEL 03 & 04 — SIDE QUESTS · Public repositories
+<div align="center"> <a href="https://github.com/Polaar027/legal"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Polaar027&repo=legal&theme=radical&bg_color=0d0f1a&title_color=c084fc&text_color=e2e8f0&icon_color=22d3ee&border_color=a855f7&border_radius=12" alt="Biblioteca Escolar PWA" /> </a> <a href="https://github.com/Polaar027/eduConnect"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Polaar027&repo=eduConnect&theme=radical&bg_color=0d0f1a&title_color=c084fc&text_color=e2e8f0&icon_color=22d3ee&border_color=a855f7&border_radius=12" alt="EduConnect" /> </a> </div>
+Level	Project	What it does	Stack	Status
+LVL 03	Biblioteca Escolar — PWA	Installable school library PWA: offline-cached catalog for students, automatic copy reservation on loan requests, and a librarian panel to manage books, approve/reject requests (14-day return window) and register returns	HTML5 CSS3 JavaScript PHP 8+ MySQL Service Worker	Functional MVP
+LVL 04	EduConnect — School Web Platform	School-oriented web frontend built with a modern component workflow	React 18 Vite 4 JavaScript HTML5	Public Prototype
+🧪 BONUS STAGE — LOCAL LAB · Prototypes & work in progress
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Software%20Architecture-00ff99?style=for-the-badge&logo=diagramsdotnet&logoColor=black" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-7b2ff7?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Backend-00c2ff?style=for-the-badge&logo=nodedotjs&logoColor=black" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
-  <img src="https://img.shields.io/badge/Databases-ff6b6b?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+Local experiments not yet published as public repositories.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+Project	Focus	Tech	Stage
+📱 NFC ID Wallet	Native Android app exploring NFC ID/card workflows	Kotlin Android Studio	Early prototype
+🤖 ATLAS AI Tutor	Text-first AI language-learning assistant	Python Flask	Local prototype
+💬 AI Discord Agent	AI-powered Discord assistant for chat automation	Python Discord	Local prototype
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:22d3ee,100:f472b6&height=3" alt="" width="100%" /> </div>
 
-## 🚀 PROJECTS.exe
+<a id="tech-stack"></a>
 
-| | Project | Description | Status |
-|:-:|---|---|:-:|
-| 📱 | **NFC ID Wallet** | Native Android NFC identity wallet | ![dev](https://img.shields.io/badge/🔧_In_development-00ff99?style=flat-square&labelColor=0d1117) |
-| 🤖 | **ATLAS AI** | AI-powered language learning platform | ![exp](https://img.shields.io/badge/🧪_Experimenting-7b2ff7?style=flat-square&labelColor=0d1117) |
-| 💬 | **Discord AI Agent** | AI-powered Discord assistant | ![dev](https://img.shields.io/badge/⚙️_Development-00c2ff?style=flat-square&labelColor=0d1117) |
-| 🌐 | **Web Applications** | Websites and management systems | ![build](https://img.shields.io/badge/💻_Building-ff9f1c?style=flat-square&labelColor=0d1117) |
+⚙️ TECH_STACK.cfg — Loadout & Skill Matrix
+<div align="center"> <img src="https://skillicons.dev/icons?i=py,js,ts,kotlin,c,cpp,java,html,css,react,nodejs,vite,tailwind,mysql,androidstudio,git,github,linux&perline=9&theme=dark" alt="Technology icons" /> </div> <br />
+Category	Technologies	Level
+Languages	Python JavaScript TypeScript Kotlin C C++ Java	Mostrar imagem
+Web	HTML CSS React Node.js Vite Tailwind CSS	Mostrar imagem
+Databases	SQL MySQL IndexedDB	Mostrar imagem
+Android	Kotlin Android Studio	Mostrar imagem
+Tools	Git GitHub Linux Open Source	Mostrar imagem
+Focus tracks	AI / ML Cybersecurity Cloud Software Engineering	Mostrar imagem
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:22d3ee,100:f472b6&height=3" alt="" width="100%" /> </div>
 
-<p align="center"><i>More projects loading... Please don't unplug the computer. ⏳</i></p>
+<a id="currently"></a>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+📡 CURRENTLY.log — Live Quest Dashboard
+<table> <tr> <td width="50%" valign="top">
+💻 Coding now
 
-## 📊 GITHUB_STATS.exe
+Escola Presença & Lanche PWA — offline reliability, face-recognition UX and encrypted sync.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Polaar027&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Polaar027&layout=compact&theme=radical&hide_border=true" alt="Most used languages" />
-</p>
+🔭 Exploring
+AI development (applied LLMs, local CV, tutors)
+Software engineering (architecture, testing, PWAs)
+Open-source ecosystems (first external PRs)
+Cybersecurity (privacy-first, E2EE)
+Cloud (serverless, deployment) </td> <td width="50%" valign="top">
+📚 Learning
+AI & Machine Learning
+Python & Node.js
+React & modern web architecture
+Kotlin / Android
+Databases & SQL
+C / C++ fundamentals
+Linux & open-source workflows </td> </tr>
+</table>
+🎯 Main Campaign — Goals
+	Objective	Trajectory
+01	Land an opportunity at an international Big Tech company	International SWE internships, global remote roles, future relocation
+02	Pursue a Computer Science degree	Strong foundations in algorithms, systems and software engineering
+03	Build a strong professional portfolio	Real, well-tested, documented projects that solve concrete problems
+04	Contribute to Open Source	Active quest: first meaningful PRs to community repositories
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:22d3ee,100:f472b6&height=3" alt="" width="100%" /> </div>
+🌌 SIDE_STATS.dat — Interests & Late-Night Audio
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Polaar027&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
+Artificial Intelligence · Gaming · Kirby & Nintendo · Languages & Cultures · Science & Tech · Astronomy & Space · Cybersecurity · Linux · Open Source
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Polaar027&theme=radical&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
-</p>
+text
+╔═════════════════════════════════════════════════════════╗
+║ AUDIO DECK // STATIC CODING VIBE (decorative, not live) ║
+╠═════════════════════════════════════════════════════════╣
+║ TAPE  : Lo-fi Hip Hop and JVKE - Late-Night Focus Tape  ║
+║ GENRE : Chill Lo-fi / Pop / Cinematic Synth             ║
+║ MODE  : [####..] Loop until 3:00 AM                     ║
+╚═════════════════════════════════════════════════════════╝
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:22d3ee,100:f472b6&height=3" alt="" width="100%" /> </div>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Polaar027&theme=react-dark&hide_border=true&area=true&color=00ff99&line=00c2ff&point=ffffff" alt="Activity graph" />
-</p>
+<a id="stats"></a>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+📊 TELEMETRY.hud — GitHub Statistics
+<div align="center"> <p> <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=Polaar027&show_icons=true&include_all_commits=true&bg_color=0d0f1a&title_color=c084fc&icon_color=22d3ee&text_color=e2e8f0&ring_color=f472b6&border_color=a855f7&border_radius=12" alt="GitHub statistics" /> <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Polaar027&layout=compact&bg_color=0d0f1a&title_color=22d3ee&text_color=e2e8f0&border_color=a855f7&border_radius=12" alt="Most used languages" /> </p> <p> <img src="https://streak-stats.demolab.com?user=Polaar027&background=0d0f1a&ring=f472b6&fire=c084fc&currStreakLabel=22d3ee&sideLabels=c084fc&currStreakNum=ffffff&sideNums=e2e8f0&dates=94a3b8&stroke=a855f7&border=a855f7&border_radius=12" alt="GitHub streak" /> </p> <p> <img src="https://github-profile-trophy.vercel.app/?username=Polaar027&theme=radical&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub trophies" /> </p> <p> <img src="https://ghchart.rshah.org/a855f7/Polaar027" alt="Contribution graph" width="95%" /> </p> <p> <sub><em>Decorative profile badges, not official certifications</em></sub><br /><br /> <img src="https://img.shields.io/badge/ACHIEVEMENT-BUG_HUNTER-22d3ee?style=for-the-badge&labelColor=0d0f1a" alt="Bug Hunter" /> <img src="https://img.shields.io/badge/ACHIEVEMENT-NIGHT_CODER-a855f7?style=for-the-badge&labelColor=0d0f1a" alt="Night Coder" /> <img src="https://img.shields.io/badge/ACHIEVEMENT-PIXEL_ARCHITECT-f472b6?style=for-the-badge&labelColor=0d0f1a" alt="Pixel Architect" /> <img src="https://img.shields.io/badge/ACHIEVEMENT-AI_EXPLORER-22d3ee?style=for-the-badge&labelColor=0d0f1a" alt="AI Explorer" /> <img src="https://img.shields.io/badge/ACHIEVEMENT-OSS_ROOKIE-a855f7?style=for-the-badge&labelColor=0d0f1a" alt="Open Source Rookie" /> </p> </div> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:22d3ee,100:f472b6&height=3" alt="" width="100%" /> </div>
 
-## 🏆 ACHIEVEMENTS.exe
+<a id="contact"></a>
 
-```diff
-+ [✓] Started learning programming
-+ [✓] Built my first applications
-+ [✓] Discovered that bugs reproduce themselves
-+ [✓] Started exploring Artificial Intelligence
-+ [✓] Created projects for my portfolio
-- [ ] Become a software engineer
-- [ ] Build something used by millions
-- [ ] Finally understand every error message
-```
+🌐 CONNECT.net — Let's Build Something
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+Interested in collaborating on a software project, open-source initiative or hackathon, or in talking about student and international tech opportunities? Let's connect:
 
-## 🌎 CONNECT.exe
+<div align="center"> <a href="https://github.com/Polaar027"> <img src="https://img.shields.io/badge/GitHub-Polaar027-a855f7?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0f1a" alt="GitHub" /> </a> <a href="https://www.linkedin.com/in/samuelpolaar"> <img src="https://img.shields.io/badge/LinkedIn-samuelpolaar-22d3ee?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0d0f1a" alt="LinkedIn" /> </a> </div> <br /> <details> <summary><code>🕹️ [SECRET CARTRIDGE] ↑ ↑ ↓ ↓ ← → ← → B A — Click to inspect</code></summary> <br />
+text
+  ★ CHEAT CODE ACCEPTED: SLEEPY_MODE_OVERRIDE ★
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/samuel-silva-13a7562b4/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sasalk921@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Polaar027">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+      (っ˘ω˘ς )   z Z Z
 
-<p align="center">
-  <b>🤝 Open to learning, collaboration and new opportunities.</b>
-  <br>
-  <b>🤝 Aberto a aprendizado, colaboração e novas oportunidades.</b>
-</p>
+  "Wait... you actually opened the secret cartridge?
+   +10 Respect, and a reminder to drink water,
+   commit your code, and maybe sleep before 3 AM.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Polaar027&color=00ff99&style=for-the-badge&label=VISITORS" alt="Profile views" />
-</p>
-
-<p align="center">
-  <i>"First, solve the problem. Then, write the code. Then, create three more problems."</i>
-  <br><br>
-  <b>💾 SYSTEM STATUS: Still running. Somehow.</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:00c2ff,100:00ff99&height=120&section=footer&text=©%202026%20Samuel.exe%20—%20All%20bugs%20reserved.&fontSize=16&fontColor=ffffff&fontAlignY=70" alt="Footer" />
-</p>
+   Poyo! — Samuel | Polaar"
+</details> <br /> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:22d3ee,100:a855f7&height=115&section=footer&text=PRESS%20START%20TO%20COLLABORATE%20%E2%96%B6%20SLEEPY%20DEV.exe&fontSize=16&fontColor=ffffff&fontAlignY=68" alt="Footer" width="100%" /> </div>
